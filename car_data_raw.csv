@@ -1,0 +1,985 @@
+Car Name,City,Year,Fuel,Km Driven,Price
+Dzire ZXI+ AGS,Hyderabad,2024,Petrol,4210km,₹ 9 10 000
+Dzire VXI,Bhilai,2024,Petrol,7049km,₹ 7 70 000
+Swift VXI,Jaipur,2024,Petrol,31112km,₹ 7 15 000
+Dzire ZXI CNG,Hyderabad,2024,CNG,54920km,₹ 9 20 000
+Dzire VXI,Bhopal,2024,Petrol,37833km,₹ 7 49 000
+Celerio ZXI+ AGS,Hyderabad,2024,Petrol,14808km,₹ 7 00 000
+Ertiga VXI CNG,Ahmedabad,2024,Petrol,17000km,₹ 11 45 000
+Dzire TOUR S CNG 1.2L 5MT,Vadodara,2024,CNG,7655km,₹ 6 80 000
+Swift VXI,Sohna,2024,Petrol,13866km,₹ 7 10 000
+Swift VXI CNG,Shirur,2024,CNG,9824km,₹ 8 10 000
+Dzire VXI CNG,Agartala,2024,CNG,2237km,₹ 8 50 000
+Dzire ZXI+ AGS,Bhilai,2024,Petrol,30544km,₹ 8 75 000
+Wagon R VXI AGS,Bengaluru,2024,Petrol,7826km,₹ 6 60 000
+Dzire ZXI AGS,Bengaluru,2024,Petrol,856km,₹ 9 60 000
+Swift VXI,Indore,2024,Petrol,12345km,₹ 6 99 000
+Dzire VXI,Deoghar,2024,Petrol,15012km,₹ 7 09 500
+Swift VXI CNG,Ahmedabad,2024,Petrol,9642km,₹ 7 75 000
+Baleno ZETA,Sohna,2023,Petrol,18316km,₹ 7 72 000
+Grand Vitara SIGMA,Rewari,2023,Petrol,27291km,₹ 12 00 000
+Ertiga VXI,Vishakhapattanam,2023,Petrol,76780km,₹ 9 70 000
+Swift ZXI,Jammu,2023,Petrol,24750km,₹ 7 10 000
+Wagon R VXI CNG,Nagpur,2023,Petrol,53906km,₹ 6 45 000
+Baleno ZETA,Bhilai,2023,Petrol,82933km,₹ 7 30 000
+Celerio VXI,Ahmedabad,2023,Petrol,12899km,₹ 6 00 000
+New Brezza ZXI,Mumbai,2023,Petrol,2210km,₹ 10 85 000
+Eeco 5-STR,Udaipur,2023,Petrol,17606km,₹ 6 17 495
+Eeco CNG 5-STR,Chennai,2023,Petrol,25914km,₹ 6 05 000
+New Brezza ZXI,New Delhi,2023,Petrol,28890km,₹ 11 80 000
+Wagon R ZXI+,Bengaluru,2023,Petrol,21506km,₹ 6 50 000
+Wagon R VXI,Nagpur,2023,Petrol,17227km,₹ 6 10 000
+Jimny ZETA ALLGRIP PRO,Hyderabad,2023,Petrol,9607km,₹ 12 00 000
+Swift VXI,Jabalpur,2023,Petrol,40812km,₹ 6 25 000
+Grand Vitara DELTA 6AT,Hyderabad,2023,Petrol,55211km,₹ 12 85 000
+Fronx DELTA CNG,Bengaluru,2023,Petrol,38570km,₹ 8 95 000
+New Brezza VXI,Hyderabad,2023,Petrol,16979km,₹ 10 25 000
+Baleno DELTA CNG,Jaipur,2023,Petrol,20885km,₹ 7 30 000
+Eeco CNG 5-STR,Ahmedabad,2023,CNG,14251km,₹ 6 50 000
+Swift VXI CNG,Baramati,2023,Petrol,60622km,₹ 7 00 000
+Swift ZXI CNG,Thane,2023,CNG,37900km,₹ 7 95 000
+Swift ZXI AGS,Nagpur,2023,Petrol,37485km,₹ 6 90 000
+Swift VXI,Perinthalmana,2023,Petrol,52464km,₹ 6 30 000
+Ertiga VXI,Ahmedabad,2023,Petrol,43000km,₹ 8 85 000
+Xl6 ZET,Jalgaon,2023,Petrol,71938km,₹ 8 50 000
+Grand Vitara DELTA 6AT,Balasore,2023,Petrol,20842km,₹ 13 85 000
+Wagon R VXI AGS,Mumbai,2023,Petrol,31744km,₹ 6 11 000
+Baleno ZETA,Vishakhapattanam,2023,Petrol,22440km,₹ 8 70 000
+Fronx TURBO ALPHA 1L,Gwalior,2023,Petrol,22222km,₹ 10 00 000
+Swift VXI CNG,New Delhi,2023,CNG,22415km,₹ 7 60 000
+Baleno ZETA CNG,Udaipur,2023,Petrol,57921km,₹ 8 65 000
+Celerio ZXI,Pune,2023,Petrol,6068km,₹ 6 75 000
+Swift VXI,Mumbai,2023,Petrol,53655km,₹ 7 85 000
+Swift ZXI CNG,Vadodara,2023,CNG,37036km,₹ 8 11 000
+New Brezza VXI AT,New Delhi,2023,Petrol,34097km,₹ 10 65 000
+Ignis ALPHA,Silchar,2023,Petrol,38581km,₹ 6 80 000
+Grand Vitara SIGMA,Sangli,2023,Petrol,19074km,₹ 11 50 000
+Fronx TURBO ALPHA 1L,Bengaluru,2023,Petrol,34635km,₹ 11 00 000
+New Brezza ZXI+,Bangalore,2023,Petrol,7889km,₹ 12 60 000
+Swift VXI,Bangalore,2023,Petrol,21198km,₹ 7 31 000
+Swift VXI,Vapi,2023,Petrol,14199km,₹ 6 50 000
+Ertiga VXI,Lucknow,2023,Petrol,87935km,₹ 9 50 000
+Fronx DELTA+,Navsari,2023,Petrol,24500km,₹ 8 95 000
+Swift ZXI CNG,Mumbai,2023,CNG,28029km,₹ 8 50 000
+Dzire VXI CNG,Solapur,2023,Petrol,43296km,₹ 7 50 000
+Wagon R VXI CNG,Udupi,2023,CNG,64443km,₹ 6 40 000
+Baleno DELTA,Bengaluru,2023,Petrol,8957km,₹ 7 80 000
+Swift VXI,Raipur,2023,Petrol,59633km,₹ 6 50 000
+Swift VXI,Jabalpur,2023,Petrol,22083km,₹ 6 75 000
+Wagon R VXI CNG,Pune,2023,CNG,13259km,₹ 6 25 000
+Fronx TURBO ZETA 1L,Bangalore,2023,Petrol,42610km,₹ 9 95 000
+Celerio VXI,Bangalore,2023,Petrol,14457km,₹ 6 25 000
+Fronx DELTA CNG,Ahmedabad,2023,Petrol,45981km,₹ 10 50 000
+Swift VXI,Ludhiana,2023,Petrol,21420km,₹ 6 80 000
+Fronx DELTA,Udaipur,2023,Petrol,28414km,₹ 8 17 939
+Ciaz ZETA,Pune,2023,Petrol,186649km,₹ 7 25 000
+Wagon R ZXI+ AGS,Bangalore,2023,Petrol,14013km,₹ 6 96 000
+Dzire ZXI+,Thanjavur,2023,Petrol,19593km,₹ 8 15 000
+Ertiga ZXI,Kottayam,2023,Petrol,40000km,₹ 9 50 000
+Grand Vitara DELTA,Bhilai,2023,Petrol,68582km,₹ 11 00 000
+Dzire VXI,Vijayawada,2023,Petrol,18131km,₹ 8 35 000
+New Brezza ZXI,Ahmedabad,2023,Petrol,22685km,₹ 10 40 000
+Swift ZXI,Bhilai,2023,Petrol,57418km,₹ 7 20 000
+Ertiga VXI,Hyderabad,2023,Petrol,44198km,₹ 9 65 000
+Jimny ALPHA ALLGRIP PRO 4AT,Kanpur,2023,Petrol,10855km,₹ 10 00 000
+Baleno ZETA CNG,Mumbai,2023,CNG,53691km,₹ 8 85 000
+New Brezza VXI,Vishakhapattanam,2023,Petrol,37670km,₹ 10 00 000
+Wagon R VXI,Pune,2023,Petrol,9074km,₹ 6 50 000
+Grand Vitara DELTA,Bhilai,2023,Petrol,68582km,₹ 11 00 000
+New Brezza ZXI,Ahmedabad,2023,Petrol,22685km,₹ 10 40 000
+Swift VXI,Nagpur,2023,Petrol,19794km,₹ 6 90 000
+Ertiga ZXI,Hyderabad,2023,Petrol,49619km,₹ 11 50 000
+Baleno ZETA AGS,Chandrapur,2023,Petrol,22697km,₹ 8 60 000
+Swift VXI,Bhuj,2023,Petrol,76275km,₹ 6 20 000
+Swift ZXI,Roorkee,2023,Petrol,50730km,₹ 7 50 000
+Swift VXI,Jammu,2023,Petrol,77654km,₹ 6 80 000
+Swift VXI,Nagpur,2023,Petrol,25564km,₹ 7 60 000
+Swift VXI,Nagpur,2023,Petrol,17170km,₹ 7 75 000
+Grand Vitara DELTA,Jalandhar,2023,Petrol,31750km,₹ 11 00 000
+New Brezza VXI,Jalandhar,2023,Petrol,55579km,₹ 9 25 000
+Fronx DELTA CNG,Mysore,2023,CNG,19789km,₹ 9 55 000
+Swift ZXI,Roorkee,2023,Petrol,50730km,₹ 7 50 000
+Swift VXI,Jammu,2023,Petrol,77654km,₹ 6 80 000
+Swift VXI,Nagpur,2023,Petrol,25564km,₹ 7 60 000
+Swift VXI,Nagpur,2023,Petrol,17170km,₹ 7 75 000
+Swift VXI,Udaipur,2023,Petrol,77418km,₹ 6 77 225
+Swift VXI AGS,Jalandhar,2023,Petrol,18429km,₹ 7 00 000
+Wagon R ZXI+,Vishakhapattanam,2023,Petrol,35120km,₹ 6 90 000
+Eeco CNG 5-STR,Bengaluru,2023,Petrol,62361km,₹ 6 10 000
+Dzire VXI,Bhilai,2023,Petrol,77269km,₹ 6 90 000
+Wagon R ZXI+,Indore,2023,Petrol,29663km,₹ 6 03 000
+Swift LXI,Nagpur,2023,Petrol,25656km,₹ 6 75 000
+New Brezza VXI,Ahmedabad,2023,Petrol,40256km,₹ 9 00 000
+Jimny ZETA ALLGRIP PRO,Jammu,2023,Petrol,29307km,₹ 9 40 000
+Swift VXI,Udaipur,2023,Petrol,77418km,₹ 6 77 225
+Swift VXI AGS,Jalandhar,2023,Petrol,18429km,₹ 7 00 000
+New Brezza VXI,Satara,2023,Petrol,50071km,₹ 9 40 000
+Wagon R ZXI,Malappuram,2023,Petrol,12368km,₹ 6 25 000
+Fronx DELTA+,Vadodara,2023,Petrol,4094km,₹ 8 11 000
+New Brezza VXI CNG,Karnal,2023,CNG,66802km,₹ 9 98 000
+New Brezza ZXI,Ahmedabad,2023,Petrol,15987km,₹ 11 75 000
+Swift LXI,Jalandhar,2023,Petrol,15226km,₹ 6 25 000
+New Brezza LXI CNG,Sangli,2023,CNG,14466km,₹ 9 50 000
+Grand Vitara ZETA CNG,New Delhi,2023,CNG,62km,₹ 16 50 000
+Dzire VXI CNG,Nashik,2023,CNG,19960km,₹ 8 25 000
+Fronx DELTA AGS,Bhopal,2023,Petrol,44159km,₹ 8 49 000
+Baleno ZETA,Mumbai,2023,Petrol,10774km,₹ 7 51 000
+Swift VXI,Bijapur,2023,Petrol,102828km,₹ 6 40 000
+Swift VXI,Shillong,2023,Petrol,2142km,₹ 8 00 000
+Ciaz SIGMA,New Delhi,2023,Petrol,10633km,₹ 8 70 000
+Swift VXI CNG,Azamgarh,2023,CNG,43938km,₹ 7 30 000
+Grand Vitara SIGMA,Amravati,2023,Petrol,2761km,₹ 10 50 000
+Wagon R VXI CNG,New Delhi,2023,CNG,43022km,₹ 6 40 000
+Grand Vitara ZETA,Karnal,2023,Petrol,24062km,₹ 13 75 000
+Baleno ZETA,Mumbai,2023,Petrol,10774km,₹ 7 51 000
+Swift VXI,Bijapur,2023,Petrol,102828km,₹ 6 40 000
+Swift VXI,Shillong,2023,Petrol,2142km,₹ 8 00 000
+Fronx DELTA+,Mangalore,2023,Petrol,18746km,₹ 9 20 000
+Baleno ZETA AGS,Pune,2023,Petrol,21188km,₹ 8 50 000
+Baleno ZETA CNG,Godhra,2023,CNG,67350km,₹ 8 30 000
+Grand Vitara ZETA,Karnal,2023,Petrol,24062km,₹ 13 75 000
+Invicto IE STRONG HYBRID ALPHA+ CVT,Patna,2023,Petrol,50043km,₹ 22 00 000
+Ciaz ALPHA,Warangal,2023,Petrol,2100km,₹ 11 10 000
+Swift VXI CNG,Azamgarh,2023,CNG,43938km,₹ 7 30 000
+Jimny ZETA ALLGRIP PRO,Ludhiana,2023,Petrol,24118km,₹ 9 50 000
+Baleno ALPHA AGS,Madurai,2023,Petrol,45869km,₹ 9 50 000
+Baleno ALPHA AGS,Madurai,2023,Petrol,45869km,₹ 9 50 000
+Fronx SIGMA CNG,Sohna,2023,CNG,34236km,₹ 7 60 000
+Dzire VXI,Vadodara,2023,Petrol,17751km,₹ 7 00 000
+Baleno ALPHA,Goa,2023,Petrol,6052km,₹ 8 90 000
+Jimny ZETA ALLGRIP PRO,Ludhiana,2023,Petrol,24118km,₹ 9 50 000
+Dzire VXI,Ghaziabad,2023,Petrol,42563km,₹ 6 45 000
+New Brezza VXI,Vishakhapattanam,2022,Petrol,42947km,₹ 9 00 000
+Wagon R VXI,Dehradun,2022,Petrol,56495km,₹ 6 30 000
+Swift VXI,Bangalore,2022,Petrol,85899km,₹ 6 25 000
+Dzire VXI,Indore,2022,Petrol,42132km,₹ 7 25 000
+Ertiga VXI CNG,Faridabad,2022,CNG,90004km,₹ 8 75 000
+Grand Vitara ALPHA,Nagpur,2022,Petrol,92380km,₹ 15 50 000
+Ertiga VXI CNG,Faridabad,2022,CNG,90004km,₹ 8 75 000
+Grand Vitara ALPHA,Nagpur,2022,Petrol,92380km,₹ 15 50 000
+Dzire ZXI AGS,Salem,2022,Petrol,59651km,₹ 8 25 000
+Wagon R VXI,Dehradun,2022,Petrol,56495km,₹ 6 30 000
+Swift VXI,Bangalore,2022,Petrol,85899km,₹ 6 25 000
+Wagon R LXI CNG,Pune,2022,CNG,30827km,₹ 6 25 000
+Wagon R LXI CNG,Panvel,2022,CNG,54850km,₹ 6 25 000
+Ciaz SIGMA,Bhopal,2022,Petrol,97198km,₹ 6 90 000
+Xl6 ZET,Barasat,2022,Petrol,27013km,₹ 8 95 000
+Dzire VXI,Visakhapatnam,2022,Petrol,8080km,₹ 7 30 000
+Swift VXI,Jamshedpur,2022,Petrol,58402km,₹ 6 50 000
+Wagon R ZXI AGS,Goa,2022,Petrol,28207km,₹ 6 00 000
+Baleno SIGMA,Gorakhpur,2022,Petrol,39242km,₹ 6 28 800
+Ciaz DELTA,Patna,2022,Petrol,65249km,₹ 6 85 000
+Dzire ZXI+,Belgaum,2022,Petrol,40141km,₹ 8 55 000
+Celerio VXI,Hoshiarpur,2022,Petrol,28020km,₹ 6 60 000
+Swift VXI,Nagpur,2022,Petrol,54275km,₹ 6 90 000
+Grand Vitara ALPHA 6AT,Kurukshetra,2022,Petrol,28660km,₹ 16 00 000
+Dzire ZXI,Hyderabad,2022,Petrol,73002km,₹ 7 25 000
+Vitara Brezza  VXI,Bangalore,2022,Petrol,32047km,₹ 9 85 000
+Vitara Brezza  ZXI+ AT,Bhopal,2022,Petrol,29982km,₹ 7 99 000
+Ertiga VXI CNG,Gurugram,2022,CNG,37867km,₹ 10 25 000
+Baleno ZETA AGS,Sohna,2022,Petrol,38246km,₹ 7 22 000
+Baleno DELTA,Ranchi,2022,Petrol,63266km,₹ 6 55 000
+Baleno DELTA,Nagpur,2022,Petrol,82181km,₹ 7 25 000
+Dzire ZXI+,Vadodara,2022,Petrol,76849km,₹ 7 86 000
+Dzire VXI,Ranchi,2022,Petrol,79721km,₹ 7 20 000
+S-Cross ZETA,Hyderabad,2022,Petrol,28011km,₹ 9 80 000
+Grand Vitara ALPHA,Nagaur,2022,Petrol,33011km,₹ 13 75 000
+Celerio VXI,Mysore,2022,Petrol,38696km,₹ 6 10 000
+Dzire VXI,Ahmedabad,2022,Petrol,132119km,₹ 6 50 000
+Xl6 ZET,Jaipur,2022,Petrol,19466km,₹ 9 85 000
+Baleno SIGMA,Jaipur,2022,Petrol,40616km,₹ 6 00 000
+Baleno ALPHA,Azamgarh,2022,Petrol,69900km,₹ 6 50 000
+Baleno ALPHA,Noida,2022,Petrol,53743km,₹ 7 80 000
+Dzire ZXI AGS,Hyderabad,2022,Petrol,60557km,₹ 7 75 000
+Dzire VXI,Ranchi,2022,Petrol,57766km,₹ 7 10 000
+S-Cross ALPHA AUTOMATIC,Hyderabad,2022,Petrol,38858km,₹ 10 40 000
+Baleno DELTA,Nagpur,2022,Petrol,32802km,₹ 7 10 000
+Swift ZXI,Goa,2022,Petrol,38070km,₹ 7 20 000
+Wagon R ZXI AGS,Bangalore,2022,Petrol,46021km,₹ 6 20 000
+Wagon R LXI CNG,Pune,2022,CNG,42471km,₹ 6 20 000
+Grand Vitara DELTA,Gurugram,2022,Petrol,67206km,₹ 9 95 000
+Wagon R VXI,Nagpur,2022,Petrol,80577km,₹ 6 50 000
+Xl6 ZET,Navi Mumbai Panvel,2022,Petrol,67215km,₹ 9 50 000
+Baleno DELTA,Pune,2022,Petrol,54208km,₹ 6 75 000
+Baleno ALPHA,Bangalore,2022,Petrol,41184km,₹ 9 50 000
+Swift VXI,Vishakhapattanam,2022,Petrol,47874km,₹ 6 40 000
+Vitara Brezza  VXI,Hyderabad,2022,Petrol,70339km,₹ 8 30 000
+Wagon R LXI CNG,Navi Mumbai Panvel,2022,Petrol,45761km,₹ 6 50 000
+Celerio VXI GREEN,Bangalore,2022,Petrol,16309km,₹ 6 25 000
+Swift VXI AGS,Calicut,2022,Petrol,28682km,₹ 7 35 000
+Swift VXI,Hubli,2022,Petrol,45986km,₹ 6 95 000
+Baleno ALPHA,Imphal,2022,Petrol,35561km,₹ 6 90 000
+Baleno ALPHA AGS,Hyderabad,2022,Petrol,35384km,₹ 9 00 000
+Ertiga VXI,Kurukshetra,2022,Petrol,65252km,₹ 8 95 000
+New Brezza VXI,Thane,2022,Petrol,26610km,₹ 7 99 000
+Baleno ALPHA,Pathankot,2022,Petrol,54699km,₹ 7 40 000
+Baleno ALPHA,Vishakhapattanam,2022,Petrol,29121km,₹ 8 30 000
+Dzire VXI AGS,Mahbubnagar,2022,Petrol,81007km,₹ 6 79 000
+Wagon R ZXI,Bangalore,2022,Petrol,17009km,₹ 6 46 000
+Dzire VXI,Vishakhapattanam,2022,Petrol,59599km,₹ 6 70 000
+Baleno SIGMA,Bhubaneswar,2022,Petrol,25746km,₹ 6 00 000
+Swift VXI,Pune,2022,Petrol,70624km,₹ 6 25 000
+Ciaz DELTA,Faridabad,2022,Petrol,69196km,₹ 6 50 000
+Ertiga VXI CNG,Surat,2022,Petrol,121210km,₹ 9 75 000
+Wagon R ZXI,Calicut,2022,Petrol,38500km,₹ 6 20 000
+Ertiga TOUR M,Ahmedabad,2022,Petrol,126000km,₹ 8 50 000
+Dzire VXI,Hyderabad,2022,Petrol,63718km,₹ 7 15 000
+Grand Vitara ALPHA 6AT,Kurukshetra,2022,Petrol,14855km,₹ 15 50 000
+Ertiga ZXI,Tiruppur,2022,Petrol,36708km,₹ 9 95 000
+Swift ZXI+,Tumkur,2022,Petrol,56178km,₹ 7 25 000
+Swift VXI,Hubli,2022,Petrol,46866km,₹ 7 45 000
+Swift VXI,Goa,2022,Petrol,57577km,₹ 6 50 000
+Vitara Brezza  LXI,Srikakuilam,2022,Petrol,70203km,₹ 6 50 000
+Dzire VXI,Patna,2022,Petrol,38566km,₹ 6 85 000
+Ciaz DELTA,Sangli,2022,Petrol,35943km,₹ 8 50 000
+Dzire VXI,Balasore,2022,Petrol,53120km,₹ 6 75 000
+Swift VXI CNG,Mehsana,2022,Petrol,81534km,₹ 6 55 000
+Celerio ZXI,Mysore,2022,Petrol,77848km,₹ 6 20 000
+Celerio VXI GREEN,Agartala,2022,CNG,54922km,₹ 6 00 000
+Wagon R ZXI,Bengaluru,2022,Petrol,24641km,₹ 6 10 000
+Grand Vitara ALPHA 6AT,Kurukshetra,2022,Petrol,14855km,₹ 15 50 000
+Swift VXI,Vishakhapattanam,2022,Petrol,56513km,₹ 6 50 000
+Swift VXI,Vishakhapattanam,2022,Petrol,41552km,₹ 6 40 000
+Dzire VXI CNG,Noida,2022,CNG,92204km,₹ 7 50 000
+Dzire VXI AGS,Jaipur,2022,Petrol,96859km,₹ 6 15 000
+Wagon R LXI CNG,Bulandshahr,2022,Petrol,66461km,₹ 6 25 000
+Ignis ALPHA,Aizawl,2022,Petrol,13301km,₹ 6 00 000
+Celerio VXI GREEN,Agartala,2022,CNG,54922km,₹ 6 00 000
+New Brezza VXI,Udupi,2022,Petrol,46849km,₹ 9 30 000
+Celerio ZXI,Mysore,2022,Petrol,77848km,₹ 6 20 000
+Baleno ALPHA,Mysore,2022,Petrol,22142km,₹ 9 10 000
+Vitara Brezza  ZXI,Raipur,2022,Petrol,79151km,₹ 8 85 000
+Ertiga ZXI,New Delhi,2022,Petrol,71188km,₹ 9 35 000
+Ertiga VXI CNG,Anand,2022,CNG,129898km,₹ 8 75 000
+Dzire VXI CNG,Bhopal,2022,Petrol,56850km,₹ 6 49 000
+Baleno ALPHA AGS,Goa,2022,Petrol,42525km,₹ 8 00 000
+New Brezza ZXI+ AT,Jaipur,2022,Petrol,42086km,₹ 11 75 000
+Vitara Brezza  ZXI,Raipur,2022,Petrol,79151km,₹ 8 85 000
+Baleno ALPHA,Mysore,2022,Petrol,22142km,₹ 9 10 000
+New Brezza VXI,Udupi,2022,Petrol,46849km,₹ 9 30 000
+Eeco CNG 5-STR,Navsari,2022,Petrol,36500km,₹ 6 00 000
+Swift VXI,Nagoan,2022,Petrol,50389km,₹ 6 20 000
+Swift ZXI,Pathankot,2022,Petrol,69882km,₹ 6 50 000
+Wagon R LXI CNG,Ahmedabad,2022,Petrol,66252km,₹ 6 75 000
+Ertiga VXI CNG,Jalgaon,2022,Petrol,89107km,₹ 9 30 000
+Dzire VXI,Mangalore,2022,Petrol,22241km,₹ 7 55 000
+Baleno ZETA,Thane,2022,Petrol,47944km,₹ 7 25 000
+Baleno ZETA,New Delhi,2022,Petrol,82703km,₹ 8 20 000
+Celerio ZXI,Udupi,2022,Petrol,65430km,₹ 6 30 000
+Vitara Brezza  VXI,Bangalore,2022,Petrol,32734km,₹ 9 21 000
+Baleno SIGMA,Chandrapur,2022,Petrol,37067km,₹ 6 80 000
+Dzire VXI AGS,Bhilai,2022,Petrol,57613km,₹ 7 00 000
+New Brezza LXI,Sohna,2022,Petrol,35657km,₹ 8 10 000
+Swift VXI,Ahmedabad,2022,Petrol,34736km,₹ 6 00 000
+Baleno DELTA,Satna,2022,Petrol,166106km,₹ 6 00 000
+Baleno DELTA,Jaipur,2022,Petrol,16700km,₹ 6 50 000
+Dzire VXI CNG,Gurugram,2022,CNG,59777km,₹ 6 95 000
+Baleno ZETA,Bengaluru,2022,Petrol,44300km,₹ 7 90 000
+Dzire VXI,Vishakhapattanam,2022,Petrol,95791km,₹ 6 50 000
+Eeco CNG 5-STR,Mumbai,2022,CNG,114087km,₹ 6 25 000
+New Brezza VXI,Bangalore,2022,Petrol,68762km,₹ 9 00 000
+Dzire LXI,Balasore,2022,Petrol,92185km,₹ 6 45 000
+Baleno ZETA,Jaipur,2022,Petrol,35759km,₹ 7 40 000
+Swift VXI,Vishakhapattanam,2022,Petrol,54703km,₹ 6 50 000
+Celerio ZXI,Bengaluru,2022,Petrol,18286km,₹ 6 25 000
+Dzire VXI AGS,Vadodara,2022,Petrol,9316km,₹ 7 45 000
+Swift VXI,Hoshiarpur,2022,Petrol,22261km,₹ 6 40 000
+Swift VXI AGS,Bangalore,2022,Petrol,41187km,₹ 7 11 000
+Ignis ZETA,Raipur,2022,Petrol,66997km,₹ 6 90 000
+Baleno ZETA,Haldwani,2022,Petrol,15439km,₹ 6 40 000
+Wagon R VXI CNG,Pune,2022,CNG,68732km,₹ 6 50 000
+Ertiga VXI,Bulandshahr,2022,Petrol,44581km,₹ 8 25 000
+Baleno ZETA,Silchar,2022,Petrol,15243km,₹ 7 50 000
+Celerio VXI GREEN,Pune,2022,Petrol,69959km,₹ 6 25 000
+Dzire VXI,Indore,2022,Petrol,59879km,₹ 7 25 000
+Ertiga VXI CNG,Hyderabad,2022,CNG,41688km,₹ 9 15 000
+Wagon R ZXI+ AGS,Patna,2022,Petrol,16006km,₹ 6 50 000
+Swift VXI,Goa,2022,Petrol,51800km,₹ 6 40 000
+Dzire VXI CNG,New Delhi,2022,Petrol,54493km,₹ 7 50 000
+Dzire VXI,Kanpur,2022,Petrol,68497km,₹ 6 40 000
+Dzire VXI,Hamirpur,2022,Petrol,53588km,₹ 6 50 000
+Dzire VXI AGS,Pattambi,2022,Petrol,26627km,₹ 7 30 000
+Celerio ZXI,Bengaluru,2022,Petrol,26772km,₹ 6 10 000
+Baleno ZETA,Madurai,2022,Petrol,75006km,₹ 7 80 000
+New Brezza VXI,Hyderabad,2022,Petrol,38018km,₹ 7 90 000
+Dzire VXI,Jabalpur,2022,Petrol,40450km,₹ 7 00 000
+Swift Dzire TOUR S STD CNG,Agartala,2022,CNG,21025km,₹ 6 60 000
+Dzire ZXI AGS,Belgaum,2022,Petrol,29450km,₹ 7 85 000
+Swift VXI,Udaipur,2022,Petrol,24434km,₹ 6 64 800
+Swift VXI,Nagpur,2022,Petrol,23052km,₹ 7 00 000
+Swift VXI,Kurukshetra,2022,Petrol,90570km,₹ 6 25 000
+Swift VXI,Nagoan,2022,Petrol,38169km,₹ 6 20 000
+Dzire VXI,Bikaner,2022,Petrol,27458km,₹ 6 49 490
+Wagon R ZXI+,Bhopal,2022,Petrol,37385km,₹ 6 49 000
+Dzire VXI,Kanpur,2022,Petrol,68497km,₹ 6 40 000
+Dzire ZXI CNG,Karnal,2022,CNG,78144km,₹ 7 80 000
+Baleno DELTA,Jaipur,2022,Petrol,34176km,₹ 6 35 000
+Wagon R ZXI AGS,Calicut,2022,Petrol,9205km,₹ 6 35 000
+Ignis ALPHA,Goa,2022,Petrol,31760km,₹ 7 00 000
+Celerio VXI GREEN,Pune,2022,Petrol,22334km,₹ 6 15 000
+Celerio VXI GREEN,Pune,2022,Petrol,17856km,₹ 6 00 000
+Vitara Brezza  LXI,Sohna,2022,Petrol,38763km,₹ 6 10 000
+Dzire VXI AGS,Jaipur,2022,Petrol,69976km,₹ 7 15 000
+Swift VXI,Hyderabad,2022,Petrol,8000km,₹ 6 00 000
+Baleno ALPHA,Trivandrum,2022,Petrol,36611km,₹ 7 85 000
+Vitara Brezza  VXI,Ranchi,2021,Petrol,56303km,₹ 9 30 658
+Baleno ZETA AUTOMATIC,Bengaluru,2021,Petrol,24042km,₹ 8 50 000
+Vitara Brezza  VXI,Ranchi,2021,Petrol,56303km,₹ 9 30 658
+S-Cross SIGMA,Belgaum,2021,Petrol,41193km,₹ 8 55 000
+Vitara Brezza  LXI,Hyderabad,2021,Petrol,97222km,₹ 6 30 000
+Ertiga ZXI+,Jaipur,2021,Petrol,63046km,₹ 7 56 000
+Baleno DELTA,Muzaffarpur,2021,Petrol,33122km,₹ 6 00 000
+Xl6 ZETA AUTOMATIC,New Delhi,2021,Petrol,85020km,₹ 9 90 000
+Ertiga ZXI,Thiruvanantpuram,2021,Petrol,22606km,₹ 10 00 000
+Baleno ZETA,Greater Noida,2021,Petrol,72132km,₹ 6 50 000
+Dzire VXI,Jammu,2021,Petrol,27048km,₹ 6 40 000
+Ertiga VXI CNG,Ahmedabad,2021,Petrol,53247km,₹ 9 90 000
+Baleno DELTA,Khargone,2021,Petrol,114383km,₹ 6 00 000
+Wagon R VXI AGS,Bengaluru,2021,Petrol,26374km,₹ 6 00 000
+Swift ZXI AGS,Mysore,2021,Petrol,92788km,₹ 6 90 000
+Vitara Brezza  ZXI,Godhra,2021,Petrol,52354km,₹ 6 90 000
+Dzire VXI,Gulbarga,2021,Petrol,1282km,₹ 6 50 000
+Vitara Brezza  ZXI+,Jaipur,2021,Petrol,72815km,₹ 8 25 000
+Vitara Brezza  VXI,Bengaluru,2021,Petrol,36718km,₹ 8 70 000
+Baleno ZETA,Ranchi,2021,Petrol,82328km,₹ 6 60 987
+Baleno DELTA,Nagpur,2021,Petrol,20321km,₹ 6 10 000
+Ertiga VXI,Pune,2021,Petrol,41114km,₹ 9 50 000
+Dzire LXI,Nagpur,2021,Petrol,54722km,₹ 6 00 000
+Vitara Brezza  ZXI,Siliguri,2021,Petrol,55801km,₹ 7 90 000
+Dzire VXI,Pattambi,2021,Petrol,38386km,₹ 6 95 000
+Baleno ZETA,Cochin,2021,Petrol,16000km,₹ 7 05 000
+Ertiga VXI,New Delhi,2021,Petrol,29009km,₹ 9 00 000
+Ertiga VXI CNG,Surat,2021,CNG,147287km,₹ 8 60 000
+Baleno DELTA,Ranchi,2021,Petrol,104183km,₹ 6 05 000
+Vitara Brezza  ZXI+,Nagaur,2021,Petrol,98261km,₹ 7 90 000
+Baleno DELTA,Ranchi,2021,Petrol,33834km,₹ 6 80 845
+Vitara Brezza  ZXI+,Imphal,2021,Petrol,29039km,₹ 6 70 000
+Ertiga ZXI,Mumbai,2021,Petrol,65793km,₹ 9 92 000
+Dzire VXI,Bhopal,2021,Petrol,83199km,₹ 6 59 000
+Ertiga ZXI,Ahmedabad,2021,Petrol,76277km,₹ 10 00 000
+Ertiga TOUR M,Haldwani,2021,Petrol,178887km,₹ 7 50 000
+Swift ZXI+,Yavatmal,2021,Petrol,30737km,₹ 8 00 000
+Vitara Brezza  VXI,Belgaum,2021,Petrol,109120km,₹ 7 50 000
+Dzire VXI AGS,Kollam,2021,Petrol,27640km,₹ 7 45 000
+Dzire VXI,Jamshedpur,2021,Petrol,64582km,₹ 6 00 000
+Swift VXI,Amravati,2021,Petrol,41386km,₹ 6 00 000
+Baleno DELTA,Bengaluru,2021,Petrol,74064km,₹ 6 45 000
+Xl6 ZETA,Kanpur,2021,Petrol,42450km,₹ 9 35 000
+Vitara Brezza  VXI,Navi Mumbai,2021,Petrol,84853km,₹ 7 40 000
+S-Cross ZETA,Surat,2021,CNG,28229km,₹ 8 00 000
+Dzire VXI,Bhilai,2021,Petrol,60584km,₹ 6 35 000
+Xl6 ZETA,Vishakhapattanam,2021,Petrol,49115km,₹ 9 20 000
+Vitara Brezza  ZXI+,Udaipur,2021,Petrol,69042km,₹ 8 02 616
+Dzire ZXI+,Madurai,2021,Petrol,172595km,₹ 6 00 000
+Xl6 ZETA,Nagaon,2021,Petrol,123082km,₹ 7 00 000
+Ertiga VXI,Golaghat,2021,Petrol,25133km,₹ 8 28 000
+Ertiga VXI CNG,Mumbai,2021,CNG,102291km,₹ 9 50 000
+Baleno DELTA,Hoshiarpur,2021,Petrol,56631km,₹ 6 30 000
+Vitara Brezza  VXI,Bangalore,2021,Petrol,23546km,₹ 9 40 000
+Vitara Brezza  LXI,Ranchi,2021,Petrol,66653km,₹ 7 70 000
+Ertiga ZXI,Calicut,2021,Petrol,37816km,₹ 9 60 000
+Baleno ZETA,Trivandrum,2021,Petrol,26126km,₹ 6 85 000
+Vitara Brezza  ZXI+,Ambala,2021,Petrol,20020km,₹ 9 65 000
+Dzire VXI,Kolhapur,2021,Petrol,78964km,₹ 6 90 000
+Dzire VXI,Patna,2021,Petrol,106054km,₹ 6 10 300
+Baleno DELTA,Jaipur,2021,Petrol,78680km,₹ 6 00 000
+Dzire VXI,Patna,2021,Petrol,106054km,₹ 6 10 300
+Vitara Brezza  ZXI,Nashik,2021,Petrol,132112km,₹ 6 50 000
+Baleno DELTA,Jaipur,2021,Petrol,78680km,₹ 6 00 000
+Baleno DELTA,Ranchi,2021,Petrol,79895km,₹ 6 55 786
+Dzire VXI,Ranchi,2021,Petrol,70871km,₹ 6 35 214
+Dzire VXI,Jamshedpur,2021,Petrol,108502km,₹ 6 25 000
+Swift VXI,Vishakhapattanam,2021,Petrol,60252km,₹ 6 50 000
+Celerio ZXI+ AGS,Mumbai,2021,Petrol,38723km,₹ 6 10 000
+Ertiga VXI CNG,Nagpur,2021,Petrol,89195km,₹ 9 50 000
+Ertiga VXI,Calicut,2021,Petrol,33104km,₹ 9 45 000
+Swift VXI,Bangalore,2021,Petrol,29954km,₹ 6 96 000
+S-Cross SIGMA,Kharagpur,2021,Petrol,30935km,₹ 7 35 000
+Wagon R LXI CNG,Pune,2021,CNG,60730km,₹ 6 00 000
+Swift VXI,Vishakhapattanam,2021,Petrol,60252km,₹ 6 50 000
+Celerio ZXI+ AGS,Mumbai,2021,Petrol,38723km,₹ 6 10 000
+Ertiga LXI,Srikakuilam,2021,Petrol,81385km,₹ 7 50 000
+Dzire VXI,Bhilai,2021,Petrol,73050km,₹ 6 20 000
+Swift ZXI AGS,Bengaluru,2021,Petrol,37806km,₹ 6 90 000
+Dzire VXI,Nagpur,2021,Petrol,34751km,₹ 7 60 000
+Baleno DELTA,New Delhi,2021,Petrol,59913km,₹ 6 10 000
+Vitara Brezza  VXI,Deoghar,2021,Petrol,79617km,₹ 6 25 000
+Baleno DELTA,Satara,2021,Petrol,46795km,₹ 6 00 000
+Vitara Brezza  ZXI+,Karimnagar,2021,Petrol,61456km,₹ 8 80 000
+Dzire ZXI,Bhilwara,2021,Petrol,83130km,₹ 6 00 000
+Dzire VXI,Nagpur,2021,Petrol,34751km,₹ 7 60 000
+Dzire VXI,Gorakhpur,2021,Petrol,44331km,₹ 6 18 800
+Wagon R LXI CNG,Pune,2021,CNG,60730km,₹ 6 00 000
+Ciaz ALPHA,Jabalpur,2021,Petrol,68326km,₹ 8 25 000
+Dzire VXI,Nagpur,2021,Petrol,99999km,₹ 6 75 000
+Vitara Brezza  ZXI,Hyderabad,2021,Petrol,44353km,₹ 8 50 000
+Swift VXI,Udupi,2021,Petrol,64285km,₹ 6 30 000
+Wagon R LXI CNG,Mumbai,2021,CNG,50653km,₹ 6 25 000
+Vitara Brezza  VXI,Kolkata,2021,Petrol,89356km,₹ 7 35 000
+Dzire VXI,Bhubaneswar,2021,Petrol,73685km,₹ 6 10 000
+Baleno DELTA,Chandrapur,2021,Petrol,66168km,₹ 7 00 000
+Dzire VXI,Bengaluru,2021,Petrol,105057km,₹ 6 00 000
+Vitara Brezza  VXI,Jhunjhunu,2021,Petrol,34500km,₹ 6 50 000
+Vitara Brezza  ZXI+,Bengaluru,2021,Petrol,51240km,₹ 9 40 000
+Ertiga ZXI+,Bharuch,2021,Petrol,47550km,₹ 9 50 000
+Dzire VXI,Bengaluru,2021,Petrol,105057km,₹ 6 00 000
+Baleno ALPHA AUTOMATIC,Bhopal,2021,Petrol,67687km,₹ 6 50 000
+Baleno DELTA,Hoshiarpur,2021,Petrol,54822km,₹ 6 45 000
+Dzire VXI AGS,Mumbai,2021,Petrol,36430km,₹ 6 50 000
+Vitara Brezza  VXI,Kolkata,2021,Petrol,89356km,₹ 7 35 000
+Ertiga VXI CNG,Mumbai,2021,CNG,65922km,₹ 10 65 000
+Baleno DELTA,Chandrapur,2021,Petrol,66168km,₹ 7 00 000
+Wagon R LXI CNG,Mumbai,2021,CNG,151023km,₹ 6 25 000
+Baleno ZETA,Thalassery,2021,Petrol,47764km,₹ 6 80 000
+Swift VXI,Malappuram,2021,Petrol,20374km,₹ 6 85 000
+Vitara Brezza  VXI,Ranchi,2021,Petrol,140086km,₹ 7 75 847
+Baleno ZETA,Mumbai,2021,Petrol,10612km,₹ 7 25 000
+Baleno ZETA,Tirunelveli,2021,Petrol,112334km,₹ 6 95 000
+Dzire ZXI,Vishakhapattanam,2021,Petrol,75277km,₹ 6 50 000
+Swift VXI,Hyderabad,2021,Petrol,31754km,₹ 6 30 000
+Vitara Brezza  ZXI+,Vijayawada,2021,Petrol,90748km,₹ 9 15 000
+Wagon R LXI CNG,Pune,2021,CNG,67723km,₹ 6 00 000
+Ertiga VXI CNG,Kanpur,2021,CNG,108240km,₹ 9 50 000
+Baleno ZETA,Jalpaiguri,2021,Petrol,20000km,₹ 6 10 000
+Vitara Brezza  VXI,Mumbai,2021,Petrol,45796km,₹ 8 90 000
+Ertiga VXI CNG,Belgaum,2021,CNG,54322km,₹ 11 60 000
+Dzire ZXI,Kota,2021,Petrol,52904km,₹ 6 80 000
+Dzire VXI,Dhanbad,2021,Petrol,32066km,₹ 6 70 000
+Ertiga VXI,Jaipur,2021,Petrol,82438km,₹ 8 25 000
+Ertiga ZXI+,Bengaluru,2021,Petrol,54937km,₹ 10 20 000
+Swift VXI,Malappuram,2021,Petrol,35386km,₹ 6 75 000
+Ciaz DELTA,Bangalore,2021,Petrol,107743km,₹ 7 25 000
+Xl6 ALPHA,Vadodara,2021,Petrol,96036km,₹ 8 25 000
+Vitara Brezza  ZXI,Hyderabad,2021,Petrol,24463km,₹ 8 40 000
+Dzire VXI,Mahbubnagar,2021,Petrol,72870km,₹ 6 49 000
+S-Cross SIGMA,Nagpur,2021,Petrol,46718km,₹ 8 50 000
+Baleno DELTA,Durgapur,2021,Petrol,40984km,₹ 6 40 000
+Dzire ZXI,Tezpur,2021,Petrol,22099km,₹ 6 20 000
+Ertiga VXI,Nagpur,2021,Petrol,44244km,₹ 9 40 000
+Ertiga VXI CNG,Surendranagar,2021,Petrol,95891km,₹ 9 50 000
+Vitara Brezza  VXI,Vishakhapattanam,2021,Petrol,53667km,₹ 9 00 000
+Ertiga VXI,Golaghat,2021,Petrol,56057km,₹ 8 59 500
+Vitara Brezza  VXI,Bengaluru,2021,Petrol,21626km,₹ 8 65 000
+Wagon R LXI CNG,Faridabad,2021,CNG,157489km,₹ 7 05 200
+Vitara Brezza  ZXI,Ranchi,2020,Petrol,57371km,₹ 7 95 451
+Vitara Brezza  ZXI,Siliguri,2020,Petrol,52167km,₹ 7 95 000
+Xl6 ZETA,Ranchi,2020,Petrol,58413km,₹ 9 40 500
+Dzire VXI,Nagpur,2020,Petrol,18214km,₹ 7 50 000
+Ertiga VXI,New Delhi,2020,Petrol,41385km,₹ 8 15 000
+Ertiga ZXI+,Sangli,2020,Petrol,130721km,₹ 9 00 000
+Ertiga ZXI+,Sangli,2020,Petrol,130721km,₹ 9 00 000
+Xl6 ALPHA,Calicut,2020,Petrol,65561km,₹ 9 20 000
+Swift VXI,Udupi,2020,Petrol,36292km,₹ 6 80 000
+Xl6 ALPHA AUTOMATIC,Vishakhapattanam,2020,Petrol,42439km,₹ 9 50 000
+Dzire VXI,Tezpur,2020,Petrol,28547km,₹ 6 50 000
+Xl6 ZETA,Nagpur,2020,Petrol,112947km,₹ 9 61 000
+Dzire ZDI AMT,Vizianagaram,2020,Diesel,121426km,₹ 6 90 000
+Dzire VXI,Dhanbad,2020,Petrol,74025km,₹ 6 40 000
+Ertiga VXI CNG,Ahmedabad,2020,Petrol,62000km,₹ 10 50 000
+Xl6 ALPHA AUTOMATIC,Vadodara,2020,Petrol,88536km,₹ 8 65 000
+Wagon R LXI,Nagpur,2020,Petrol,44861km,₹ 6 00 000
+Ertiga ZXI 4AT,Haldwani,2020,Petrol,119724km,₹ 8 00 000
+Vitara Brezza  ZXI,Chennai,2020,Petrol,32994km,₹ 8 60 000
+Ertiga VXI CNG,Panvel,2020,Petrol,96249km,₹ 10 00 000
+Ciaz SIGMA,Hyderabad,2020,Petrol,94631km,₹ 8 60 000
+Vitara Brezza  VXI,Udupi,2020,Petrol,32845km,₹ 8 50 000
+Swift VXI,Jammu,2020,Petrol,36616km,₹ 6 00 000
+Baleno ZETA,Kollam,2020,Petrol,39000km,₹ 6 75 000
+Dzire LXI,Bengaluru,2020,Petrol,37444km,₹ 6 70 000
+Ertiga VXI,Pune,2020,Petrol,60953km,₹ 8 00 000
+Vitara Brezza  VXI,Cochin,2020,Petrol,49758km,₹ 8 05 000
+Swift VXI,Malappuram,2020,Petrol,111990km,₹ 6 00 000
+Baleno ALPHA,Hyderabad,2020,Petrol,44518km,₹ 7 50 000
+Swift VXI,Bengaluru,2020,Petrol,19625km,₹ 6 70 000
+Vitara Brezza  VXI,Udupi,2020,Petrol,34518km,₹ 8 15 000
+Ertiga VXI CNG,Baramati,2020,Petrol,132204km,₹ 9 20 000
+Swift ZXI+ AMT,Surat,2020,Petrol,22979km,₹ 6 51 000
+Dzire VXI,Coimbatore,2020,Petrol,61021km,₹ 6 95 000
+Dzire VXI,Mumbai,2020,Petrol,49438km,₹ 7 20 000
+Vitara Brezza  VXI,Bangalore,2020,Petrol,58483km,₹ 8 75 000
+Ertiga ZXI,Cochin,2020,Petrol,37757km,₹ 9 75 000
+Xl6 ZETA,Belgaum,2020,Petrol,38382km,₹ 10 45 000
+Ertiga ZXI 4AT,Hyderabad,2020,Petrol,64910km,₹ 10 20 000
+Ertiga VXI CNG,Pune,2020,CNG,81113km,₹ 11 00 000
+Vitara Brezza  VXI,Noida,2020,Petrol,58530km,₹ 6 79 999
+Vitara Brezza  LXI,Kota,2020,Petrol,192658km,₹ 7 50 000
+Dzire ZXI AGS,Bangalore,2020,Petrol,44440km,₹ 6 75 000
+S-Cross ZETA,Bengaluru,2020,Petrol,43188km,₹ 8 60 000
+Dzire VXI,Bengaluru,2020,Petrol,88244km,₹ 6 15 000
+Vitara Brezza  VXI,Ratlam,2020,Petrol,82415km,₹ 6 25 000
+Vitara Brezza  LXI,Jammu,2020,Petrol,95423km,₹ 6 10 000
+Vitara Brezza  LXI,Kota,2020,Petrol,192658km,₹ 7 50 000
+Ciaz SIGMA,Raipur,2020,Petrol,108270km,₹ 6 20 000
+S-Cross ALPHA AUTOMATIC,Bangalore,2020,Petrol,29187km,₹ 9 00 000
+Dzire VXI,Mysore,2020,Petrol,13969km,₹ 6 60 000
+Swift VXI AMT,Nagpur,2020,Petrol,35721km,₹ 6 80 000
+Xl6 ALPHA AUTOMATIC,Faridabad,2020,Petrol,86918km,₹ 8 90 000
+Vitara Brezza  ZDI+,Manesar,2020,Diesel,76854km,₹ 6 50 000
+Vitara Brezza  ZXI+,Ranchi,2020,Petrol,108429km,₹ 7 25 000
+Dzire VXI,Dhanbad,2020,Petrol,52463km,₹ 6 00 000
+Baleno ZETA,Balasore,2020,Petrol,77084km,₹ 6 65 000
+Dzire VXI,Dhanbad,2020,Petrol,28894km,₹ 6 30 000
+Ertiga VXI,Ahmedabad,2020,Petrol,68000km,₹ 9 90 000
+Vitara Brezza  LXI,Raipur,2020,Petrol,99849km,₹ 7 20 000
+Baleno ZETA AUTOMATIC,Khargone,2020,Petrol,19130km,₹ 8 00 000
+Xl6 ALPHA,Bharuch,2020,Petrol,125008km,₹ 8 00 000
+Baleno DELTA,Indore,2020,Petrol,43172km,₹ 6 00 000
+Dzire VXI,Ahmedabad,2020,Petrol,65501km,₹ 6 10 000
+Baleno ZETA,Bhopal,2020,Petrol,91841km,₹ 6 20 000
+Dzire VXI AMT,Bengaluru,2020,Petrol,36630km,₹ 7 15 000
+Xl6 ALPHA,Bharuch,2020,Petrol,125008km,₹ 8 00 000
+Baleno DELTA,Indore,2020,Petrol,43172km,₹ 6 00 000
+Wagon R LXI CNG,Lucknow,2020,Petrol,0km,₹ 6 10 000
+Baleno ALPHA,Trivandrum,2020,Petrol,28174km,₹ 7 15 000
+Baleno ZETA,Jalandhar,2020,Petrol,33179km,₹ 6 60 000
+Swift VXI AMT,New Delhi,2020,Petrol,70655km,₹ 6 15 000
+Vitara Brezza  VXI,Patna,2020,Petrol,85000km,₹ 6 20 000
+Dzire VXI,Purnea,2020,Petrol,68784km,₹ 6 20 000
+S-Cross ZETA,Visakhapatnam,2020,Petrol,35972km,₹ 8 60 000
+Swift VXI AMT,Malappuram,2020,Petrol,23782km,₹ 7 00 000
+Baleno ALPHA,Bengaluru,2020,Petrol,52550km,₹ 7 85 000
+Dzire VXI,Jammu,2020,Petrol,57200km,₹ 6 20 000
+Dzire VXI,Jaipur,2020,Petrol,81232km,₹ 6 28 000
+Ciaz SIGMA,Faridabad,2020,Petrol,45813km,₹ 6 35 000
+Vitara Brezza  ZXI+,Rajkot,2020,Petrol,99670km,₹ 8 15 000
+Vitara Brezza  VXI,Guwahati,2020,Petrol,21628km,₹ 9 00 000
+S-Cross ZETA AUTOMATIC,Kolhapur,2020,Petrol,62252km,₹ 8 95 000
+Dzire VXI,Jaipur,2020,Petrol,149074km,₹ 6 25 000
+Baleno ZETA,Udaipur,2020,Petrol,72607km,₹ 6 86 372
+Dzire ZXI AGS,Bengaluru,2020,Petrol,37442km,₹ 6 45 000
+Dzire VXI AGS,Mumbai,2020,Petrol,68321km,₹ 6 20 000
+Baleno ALPHA,Hyderabad,2020,Petrol,115252km,₹ 6 70 000
+Ertiga ZXI+,Nashik,2020,Petrol,53861km,₹ 8 70 000
+Vitara Brezza  ZXI,Tezpur,2020,Petrol,55947km,₹ 7 80 000
+Vitara Brezza  ZXI+,Belgaum,2020,Petrol,44968km,₹ 9 83 000
+Vitara Brezza  ZXI,Tezpur,2020,Petrol,55947km,₹ 7 80 000
+S-Cross ZETA AUTOMATIC,Kolhapur,2020,Petrol,62252km,₹ 8 95 000
+Dzire VXI,Jaipur,2020,Petrol,149074km,₹ 6 25 000
+Baleno ZETA,Indore,2020,Petrol,63894km,₹ 6 00 000
+Vitara Brezza  VDI,Hamirpur,2019,Petrol,46704km,₹ 6 50 000
+Vitara Brezza  VDI,Jabalpur,2019,Diesel,55138km,₹ 7 50 000
+Ciaz DELTA,Salem,2019,Petrol,17091km,₹ 7 90 000
+Ertiga VXI,Jorhat,2019,Petrol,79568km,₹ 7 80 000
+Vitara Brezza  VDI,Ludhiana,2019,Diesel,13202km,₹ 6 95 000
+Dzire VDI,Indore,2019,Diesel,105870km,₹ 6 51 000
+Dzire VDI AMT,Salem,2019,Petrol,76975km,₹ 7 50 000
+Baleno DELTA,Mysore,2019,Petrol,55209km,₹ 6 50 000
+S-Cross DDIS 200 ALPHA,Shimla,2019,Diesel,85897km,₹ 8 00 000
+Vitara Brezza  ZDI+ AMT,Vishakhapattanam,2019,Diesel,92818km,₹ 7 40 000
+S-Cross SIGMA,Pune,2019,Diesel,69498km,₹ 7 60 000
+Dzire VXI,Sangli,2019,Petrol,59248km,₹ 6 40 000
+Baleno DELTA,Mysore,2019,Petrol,39881km,₹ 6 10 000
+Vitara Brezza  VDI,Jabalpur,2019,Diesel,139099km,₹ 6 00 000
+Swift VXI,Bangalore,2019,Petrol,76419km,₹ 6 35 000
+Dzire ZXI+,Guwahati,2019,Petrol,69768km,₹ 6 00 000
+Xl6 ALPHA,Nagoan,2019,Petrol,170186km,₹ 7 80 000
+Dzire VXI AMT,Vishakhapattanam,2019,Petrol,25747km,₹ 6 50 000
+Swift VXI AMT,Calicut,2019,Petrol,66990km,₹ 6 00 000
+Vitara Brezza  VDI,Vijayawada,2019,Diesel,98652km,₹ 6 80 000
+Ertiga VDI,Navi Mumbai,2019,Diesel,242155km,₹ 7 50 000
+Vitara Brezza  VDI,Kayamkulam,2019,Petrol,134492km,₹ 6 95 000
+Ertiga AUTOMATIC VXI,Srikakuilam,2019,Petrol,87904km,₹ 7 10 000
+Ertiga AUTOMATIC ZXI,Bengaluru,2019,Petrol,41069km,₹ 10 25 000
+Dzire ZXI+ AMT,Udaipur,2019,Petrol,96974km,₹ 7 19 337
+Ciaz DELTA,Nagpur,2019,Petrol,69203km,₹ 7 50 000
+Dzire VDI AMT,Baramati,2019,Diesel,160044km,₹ 6 45 000
+Swift VXI,Mysore,2019,Petrol,47691km,₹ 6 25 000
+Swift VXI,Golaghat,2019,Petrol,41053km,₹ 6 00 000
+Ertiga ZDI,Kalyan,2019,Diesel,110727km,₹ 10 00 000
+Ertiga VXI CNG,New Delhi,2019,CNG,60371km,₹ 8 95 000
+Ertiga VXI CNG,New Delhi,2019,CNG,60371km,₹ 8 95 000
+Dzire VXI AMT,Sangli,2019,Petrol,23451km,₹ 6 40 000
+Baleno DELTA,Mumbai,2019,Petrol,46926km,₹ 6 25 000
+Dzire VDI AMT,Baramati,2019,Diesel,160044km,₹ 6 45 000
+Swift VXI,Mysore,2019,Petrol,47691km,₹ 6 25 000
+Swift VXI,Golaghat,2019,Petrol,41053km,₹ 6 00 000
+Swift VXI AMT,Bangalore,2019,Petrol,53870km,₹ 6 61 000
+Swift ZXI AMT,Goa,2019,Petrol,73383km,₹ 6 50 000
+Vitara Brezza  ZDI,Hubli,2019,Diesel,69869km,₹ 8 60 000
+Dzire VXI,Bangalore,2019,Petrol,61152km,₹ 6 41 000
+Xl6 ALPHA,Guwahati,2019,Petrol,86453km,₹ 8 25 000
+S-Cross DELTA,Hyderabad,2019,Diesel,37810km,₹ 9 00 000
+Ignis ZETA AMT,Goa,2019,Petrol,62517km,₹ 6 00 000
+Ertiga AUTOMATIC ZXI,Bengaluru,2019,Petrol,48702km,₹ 9 75 000
+Baleno ALPHA,Trichy,2019,Petrol,100549km,₹ 6 50 000
+Baleno ZETA,Nagpur,2019,Petrol,79765km,₹ 6 30 000
+Ertiga AUTOMATIC VXI,Nagpur,2019,Petrol,58021km,₹ 8 65 000
+Ciaz DELTA,Balasore,2019,Petrol,128666km,₹ 6 85 000
+Swift VDI,Madurai,2019,Diesel,134453km,₹ 6 00 000
+Vitara Brezza  ZDI AMT,Gurugram,2019,Diesel,131555km,₹ 6 00 000
+Vitara Brezza  VDI,Karimnagar,2019,Diesel,182667km,₹ 7 35 000
+Ertiga ZXI+,Calicut,2019,Petrol,49778km,₹ 9 30 000
+Vitara Brezza  VDI AMT,Bangalore,2019,Diesel,99296km,₹ 8 20 000
+Baleno DELTA,Thiruvalla,2019,Petrol,75952km,₹ 6 90 000
+Dzire VXI AMT,Malappuram,2019,Petrol,60870km,₹ 6 00 000
+Vitara Brezza  VDI,Karimnagar,2019,Diesel,182667km,₹ 7 35 000
+Swift VXI,Bangalore,2019,Petrol,43027km,₹ 6 56 000
+Dzire VXI AMT,Pune,2019,Petrol,61455km,₹ 6 60 000
+Baleno DELTA,Thiruvalla,2019,Petrol,75952km,₹ 6 90 000
+Swift VXI AMT,Pattambi,2019,Petrol,72308km,₹ 6 40 000
+Baleno DELTA,Goa,2019,Petrol,60677km,₹ 6 45 000
+Baleno DELTA,Hubli,2019,Petrol,153895km,₹ 6 10 000
+Baleno ALPHA,Thane,2019,Petrol,33022km,₹ 6 35 000
+Ertiga VXI,Ahmedabad,2019,Petrol,92567km,₹ 6 75 000
+Baleno DELTA,Nagpur,2019,Petrol,48382km,₹ 6 10 000
+Dzire ZXI+,Bengaluru,2019,Petrol,69477km,₹ 7 70 000
+Baleno DELTA,Hubli,2019,Petrol,153895km,₹ 6 10 000
+Ertiga AUTOMATIC ZXI,Ichalkaranji,2019,Petrol,120320km,₹ 8 95 000
+Dzire ZXI,Bikaner,2019,Petrol,74477km,₹ 6 10 000
+Dzire VXI,Hyderabad,2019,Petrol,46364km,₹ 7 20 000
+Dzire VDI,Solapur,2019,Diesel,154778km,₹ 7 00 000
+Vitara Brezza  VDI,Vijayawada,2019,Diesel,122334km,₹ 6 35 000
+Ertiga ZXI+,Noida,2019,Petrol,134881km,₹ 7 00 000
+Dzire VXI,Agartala,2019,Petrol,30263km,₹ 6 00 000
+Dzire VXI,Shaibzada Ajit Singh Nagar,2019,Petrol,62125km,₹ 6 25 000
+Ertiga VXI,Hyderabad,2019,Petrol,56753km,₹ 8 30 000
+Vitara Brezza  ZDI+,Rourkela,2019,Diesel,148294km,₹ 6 85 000
+Ertiga ZXI+,Bharuch,2019,Petrol,116998km,₹ 8 10 000
+Ertiga ZXI+,Noida,2019,Petrol,134881km,₹ 7 00 000
+Ertiga VXI,Nagoan,2019,Petrol,106677km,₹ 7 40 000
+Ertiga VXI,Hyderabad,2019,Petrol,56753km,₹ 8 30 000
+Vitara Brezza  VDI AMT,Sirsa,2019,Diesel,110534km,₹ 6 00 000
+Dzire ZXI+,Bhubaneswar,2019,Petrol,85236km,₹ 6 00 000
+Vitara Brezza  VDI,Karimnagar,2019,Diesel,160832km,₹ 7 50 000
+Dzire ZXI+ AMT,Thane,2019,Petrol,72773km,₹ 6 50 000
+Ertiga VDI,Vishakhapattanam,2019,Petrol,127890km,₹ 6 80 000
+Vitara Brezza  ZDI+,Karimnagar,2019,Diesel,95353km,₹ 9 00 000
+Baleno ZETA,Bangalore,2019,Diesel,48992km,₹ 7 15 000
+Baleno ALPHA,Sangli,2019,Diesel,114988km,₹ 6 80 000
+Vitara Brezza  ZDI,Bhopal,2019,Diesel,116124km,₹ 7 00 000
+Ertiga VDI,Vishakhapattanam,2019,Petrol,127890km,₹ 6 80 000
+Baleno ZETA,Bangalore,2019,Diesel,48992km,₹ 7 15 000
+Ciaz ALPHA AUTOMATIC,Hyderabad,2019,Petrol,114202km,₹ 6 85 000
+Vitara Brezza  ZDI,Ahmedabad,2019,Petrol,126410km,₹ 8 50 000
+Swift VXI,Tezpur,2019,Petrol,46264km,₹ 6 00 000
+Swift ZXI,Ranchi,2019,Petrol,82350km,₹ 6 30 000
+Vitara Brezza  LDI,Satna,2019,Diesel,32047km,₹ 7 40 000
+Vitara Brezza  ZDI AMT,Ambala,2019,Diesel,28000km,₹ 6 25 000
+Vitara Brezza  ZDI+,Nellore,2019,Diesel,170965km,₹ 6 85 000
+Vitara Brezza  VDI,Enikepadu,2019,Diesel,140422km,₹ 7 05 000
+Baleno ZETA,Chandrapur,2019,Petrol,61146km,₹ 6 00 000
+Baleno ALPHA AUTOMATIC,Anand,2018,Petrol,88042km,₹ 6 35 000
+Vitara Brezza  ZDI+,Nashik,2018,Diesel,95199km,₹ 8 40 000
+Dzire ZXI+ AMT,Mysore,2018,Petrol,112115km,₹ 6 15 000
+Ertiga VDI,Dehradun,2018,Petrol,55696km,₹ 7 80 000
+S-Cross ZETA,Jaipur,2018,Diesel,149564km,₹ 6 55 000
+Ciaz ZETA AUTOMATIC,Bengaluru,2018,Petrol,47138km,₹ 7 20 000
+Baleno ALPHA AUTOMATIC,Bangalore,2018,Petrol,40972km,₹ 7 00 000
+Vitara Brezza  VDI,Bhopal,2018,Diesel,81650km,₹ 7 49 000
+Vitara Brezza  VDI,Vadodara,2018,Diesel,74083km,₹ 6 25 000
+Dzire VXI AMT,Jaipur,2018,Petrol,17961km,₹ 6 00 000
+Ciaz ALPHA,Bengaluru,2018,Petrol,81622km,₹ 6 85 000
+Baleno DELTA,Indore,2018,Diesel,65339km,₹ 6 85 000
+Dzire VDI,Mysore,2018,Diesel,33826km,₹ 6 10 000
+Baleno DELTA,Indore,2018,Diesel,65339km,₹ 6 85 000
+Dzire VDI,Mysore,2018,Diesel,33826km,₹ 6 10 000
+Ertiga VDI,Nagpur,2018,Diesel,95623km,₹ 7 50 000
+Vitara Brezza  VDI,Bhopal,2018,Diesel,89054km,₹ 6 75 000
+Dzire VXI,Salem,2018,Petrol,111210km,₹ 6 55 000
+Ertiga VDI,Nashik,2018,Diesel,86532km,₹ 8 25 000
+Vitara Brezza  ZDI+,Pathankot,2018,Diesel,139693km,₹ 6 10 000
+Ertiga VXI,Calicut,2018,Petrol,41295km,₹ 7 25 000
+Baleno DELTA AUTOMATIC,Pune,2018,Petrol,20120km,₹ 6 25 000
+Swift ZXI AMT,Calicut,2018,Petrol,57406km,₹ 6 20 000
+Dzire VXI,Mysore,2018,Petrol,112245km,₹ 6 35 000
+Dzire VXI,Mysore,2018,Petrol,114229km,₹ 6 00 000
+Vitara Brezza  ZDI AMT,Mysore,2018,Diesel,120482km,₹ 8 05 000
+Ertiga ZXI+,Bikaner,2018,Petrol,30000km,₹ 9 50 000
+Dzire ZXI,Hamirpur,2018,Petrol,70403km,₹ 6 51 000
+Vitara Brezza  ZDI AMT,Pune,2018,Petrol,106739km,₹ 7 50 000
+Baleno DELTA AUTOMATIC,Indore,2018,Petrol,36173km,₹ 6 10 000
+Vitara Brezza  ZDI,Calicut,2018,Diesel,115489km,₹ 8 50 000
+Dzire VXI,Cuttack,2018,Petrol,112572km,₹ 6 70 000
+Dzire ZXI,Mysore,2018,Petrol,189670km,₹ 6 20 000
+Swift VDI,Mysore,2018,Diesel,69693km,₹ 6 00 000
+Swift ZXI AMT,Calicut,2018,Petrol,57406km,₹ 6 20 000
+Dzire VXI,Mysore,2018,Petrol,112245km,₹ 6 35 000
+Swift VDI,Malappuram,2018,Diesel,107336km,₹ 6 00 000
+Dzire VXI,Mysore,2018,Petrol,114229km,₹ 6 00 000
+Vitara Brezza  ZDI AMT,Nagpur,2018,Diesel,84726km,₹ 7 50 000
+Baleno DELTA,Ahmedabad,2018,Petrol,41188km,₹ 6 00 000
+Dzire VDI AMT,Gwalior,2018,Diesel,98738km,₹ 6 00 000
+Dzire VXI AMT,Mumbai,2018,Petrol,54105km,₹ 6 00 000
+Dzire ZXI AMT,Mumbai,2018,Petrol,46655km,₹ 6 25 000
+S-Cross ZETA,Hyderabad,2018,Diesel,140474km,₹ 8 80 000
+Vitara Brezza  VDI,Pune,2018,Diesel,98184km,₹ 7 65 000
+Ciaz ALPHA,Kota,2018,Diesel,132813km,₹ 6 70 000
+Ertiga VDI,Bhilai,2018,Diesel,110400km,₹ 7 50 000
+Ertiga VDI,Karimnagar,2018,Diesel,227099km,₹ 7 40 000
+Dzire VDI,Hosur,2018,Petrol,58187km,₹ 7 30 000
+S-Cross DELTA,Hyderabad,2018,Diesel,83953km,₹ 8 50 000
+Vitara Brezza  VDI,Raipur,2018,Diesel,118055km,₹ 6 00 000
+Ciaz ZETA,Salem,2018,Petrol,53118km,₹ 7 90 000
+Ertiga VDI,Tumkur,2018,Diesel,146258km,₹ 7 60 000
+Ciaz ALPHA,Bhopal,2018,Petrol,30839km,₹ 6 49 000
+Baleno DELTA,Nagpur,2018,Petrol,45961km,₹ 6 00 000
+Vitara Brezza ZDI,Hoshiarpur,2018,Diesel,113000km,₹ 7 85 000
+Vitara Brezza  VDI,Bangalore,2018,Diesel,103555km,₹ 7 55 000
+Swift VXI AMT,Kayamkulam,2018,Petrol,48664km,₹ 6 05 000
+Baleno ALPHA,Vishakhapattanam,2018,Diesel,129042km,₹ 6 50 000
+Vitara Brezza  VDI,Navi Mumbai,2018,Diesel,91565km,₹ 7 50 000
+Vitara Brezza  VDI,Satna,2018,Petrol,67824km,₹ 6 80 000
+Ciaz ALPHA,Jaipur,2018,Petrol,89264km,₹ 6 65 000
+Ertiga VXI,Godhra,2018,CNG,205731km,₹ 6 20 000
+Ertiga ZXI+,Mysore,2018,Petrol,112545km,₹ 7 20 000
+Ertiga VXI,Bangalore,2018,Petrol,68333km,₹ 8 15 000
+Dzire ZXI+,Balasore,2018,Petrol,70712km,₹ 6 45 000
+Vitara Brezza  ZDI+,Aurangabad,2018,Diesel,121822km,₹ 7 40 000
+Swift VXI AMT,Trivandrum,2018,Petrol,41161km,₹ 6 00 000
+Swift VDI,Nagpur,2018,Diesel,78412km,₹ 7 00 000
+Vitara Brezza  ZDI,Bijapur,2018,Diesel,282285km,₹ 8 00 000
+Ertiga ZDI,Ahmedabad,2018,Petrol,269502km,₹ 7 75 000
+Ciaz ALPHA AUTOMATIC,Ahmedabad,2018,Petrol,52000km,₹ 7 00 000
+Baleno DELTA,Nagpur,2018,Petrol,58241km,₹ 6 45 000
+Vitara Brezza  VDI,Indore,2018,Diesel,68835km,₹ 6 50 000
+Swift VXI AMT,Trivandrum,2018,Petrol,41161km,₹ 6 00 000
+Ertiga VDI,Navi Mumbai,2018,Petrol,47655km,₹ 7 40 000
+Dzire ZXI,Bhubaneswar,2018,Petrol,33946km,₹ 6 09 000
+Vitara Brezza  VDI,Shaibzada Ajit Singh Nagar,2018,Diesel,126358km,₹ 6 50 000
+Swift ZDI AMT,Satara,2018,Diesel,103297km,₹ 6 35 000
+Swift VXI AMT,Nagpur,2018,Petrol,59724km,₹ 6 20 000
+Ertiga VXI,Nagoan,2018,Petrol,29047km,₹ 7 50 000
+Dzire ZXI+,Kolkata,2018,Petrol,73946km,₹ 6 24 000
+Vitara Brezza  ZDI+,Rewari,2018,Diesel,50025km,₹ 6 50 000
+Vitara Brezza  LDI,Ludhiana,2018,Diesel,58137km,₹ 6 25 000
+Dzire VXI,Bangalore,2018,Petrol,36907km,₹ 6 40 000
+Dzire ZXI AMT,Bhopal,2018,Petrol,28075km,₹ 6 60 000
+Ertiga VDI,Mehsana,2018,Diesel,130736km,₹ 6 55 000
+Swift VXI AMT,Nagpur,2018,Petrol,59724km,₹ 6 20 000
+Ertiga VXI,Nagoan,2018,Petrol,29047km,₹ 7 50 000
+Ciaz DELTA,Udupi,2018,Petrol,42347km,₹ 6 60 000
+Swift VDI,Sangli,2018,Diesel,61034km,₹ 7 60 000
+Ciaz ALPHA,Hyderabad,2018,Petrol,48512km,₹ 6 50 000
+Ertiga VXI,Goa,2018,Petrol,46806km,₹ 7 40 000
+S-Cross ALPHA,Hyderabad,2018,Diesel,79180km,₹ 9 30 000
+Swift VXI,Mysore,2018,Petrol,69297km,₹ 6 60 000
+Vitara Brezza  VDI,Malappuram,2018,Diesel,104377km,₹ 6 95 000
+Ertiga VDI,Mehsana,2018,Diesel,0km,₹ 6 65 000
+Baleno ALPHA,Jaipur,2018,Petrol,79103km,₹ 6 10 000
+Ciaz ZDI PLUS,Gwalior,2018,Diesel,147659km,₹ 7 15 000
+Baleno SIGMA,Dhule,2018,Diesel,97230km,₹ 6 25 000
+Swift ZDI+,Vishakhapattanam,2018,Diesel,132634km,₹ 6 25 000
+Swift VXI,Bengaluru,2018,Petrol,89463km,₹ 6 15 000
+Ertiga ZDI,Azamgarh,2018,Diesel,176869km,₹ 7 00 000
+Ertiga ZDI+,Aurangabad,2018,Diesel,159505km,₹ 7 60 000
+Ciaz ZETA 1.4 AT,Bangalore,2018,Petrol,54759km,₹ 8 65 000
+Baleno DELTA,Madurai,2018,Diesel,150007km,₹ 6 20 000
+Dzire VXI,Nagpur,2018,Petrol,76665km,₹ 6 25 000
+Ciaz ALPHA,Mysore,2018,Petrol,39207km,₹ 7 95 000
+Ertiga VDI,Vapi,2018,Diesel,86832km,₹ 8 25 000
+Vitara Brezza  ZDI,Chandrapur,2018,Diesel,203615km,₹ 6 75 000
+Dzire ZDI+ AMT,Pune,2018,Diesel,98126km,₹ 7 01 000
+Ertiga GREEN VXI,Mumbai,2018,CNG,111306km,₹ 7 85 000
+Vitara Brezza  VDI,Satna,2018,Petrol,79667km,₹ 6 40 000
+Dzire VXI,Bengaluru,2018,Petrol,68800km,₹ 6 40 000
+Vitara Brezza  VDI,Kalyan,2018,Diesel,74529km,₹ 7 20 000
+S-Cross DELTA,Tuticorin,2018,Diesel,197652km,₹ 7 50 000
+Swift ZXI+,Tezpur,2018,Petrol,52375km,₹ 7 23 000
+Ciaz ALPHA,Hyderabad,2018,Petrol,30255km,₹ 6 40 000
+Vitara Brezza  VDI AMT,Nawanshahr,2018,Diesel,75459km,₹ 6 50 000
+Vitara Brezza  VDI,Raipur,2018,Diesel,105044km,₹ 7 00 000
+Dzire VDI AMT,Bangalore,2018,Diesel,69008km,₹ 6 75 000
+Ertiga VDI,Nizamabad,2018,Diesel,180358km,₹ 7 50 000
+Vitara Brezza  VDI,Satna,2018,Petrol,79667km,₹ 6 40 000
+Dzire VXI,Bengaluru,2018,Petrol,68800km,₹ 6 40 000
+Vitara Brezza  VDI,Raipur,2018,Diesel,105044km,₹ 7 00 000
+Vitara Brezza  ZDI+,Hoshiarpur,2018,Diesel,154731km,₹ 7 50 000
+Ertiga GREEN VXI,Navi Mumbai,2018,CNG,88516km,₹ 7 30 000
+Ciaz ALPHA,Jaipur,2018,Petrol,35051km,₹ 6 70 000
+Baleno ALPHA,Salem,2018,Diesel,168840km,₹ 6 40 000
+Ciaz ALPHA,Hyderabad,2018,Petrol,30255km,₹ 6 40 000
+Vitara Brezza  ZDI+ AMT,Kolhapur,2018,Diesel,115718km,₹ 8 40 000
+Ciaz ALPHA,Jaipur,2018,Petrol,50056km,₹ 7 10 000
+Vitara Brezza  VDI AMT,Pune,2018,Diesel,103191km,₹ 7 00 000
+Vitara Brezza  VDI,Hospet,2018,Diesel,152537km,₹ 6 75 000
+Dzire ZDI+ AMT,Salem,2018,Diesel,90100km,₹ 7 90 000
+Ciaz ALPHA,Bilaspur,2018,Petrol,56838km,₹ 6 15 000
+Vitara Brezza  ZDI AMT,Navi Mumbai Panvel,2018,Petrol,108271km,₹ 6 20 000
+Ertiga VDI,Nagpur,2018,Diesel,114130km,₹ 9 00 000
+Ciaz DELTA,Lucknow,2018,Diesel,103161km,₹ 6 70 000
+S-Cross DELTA,Chandrapur,2018,Diesel,142443km,₹ 6 80 000
+S-Cross DELTA,Vishakhapattanam,2017,Diesel,109681km,₹ 6 10 000
+Ciaz ALPHA AUTOMATIC,Pune,2017,Petrol,71408km,₹ 6 25 000
+Dzire VXI,Jaipur,2017,Petrol,64914km,₹ 6 50 000
+Dzire VDI,Karimnagar,2017,Diesel,137736km,₹ 6 20 000
+Vitara Brezza  ZDI,Hyderabad,2017,Diesel,105015km,₹ 7 95 000
+Ciaz ALPHA AUTOMATIC,Pune,2017,Petrol,71408km,₹ 6 25 000
+S-Cross SIGMA,Belgaum,2017,Diesel,132433km,₹ 6 95 000
+Ciaz SIGMA,Mangalore,2017,Diesel,77476km,₹ 6 50 000
+Ciaz ALPHA,Thalassery,2017,Petrol,69589km,₹ 6 00 000
+S-Cross SIGMA,Nagpur,2017,Petrol,73385km,₹ 7 25 000
+Dzire ZXI AMT,Bengaluru,2017,Petrol,71491km,₹ 6 40 000
+Dzire VXI AMT,Bengaluru,2017,Petrol,61606km,₹ 6 55 000
+Baleno ZETA AUTOMATIC,Pune,2017,Petrol,45830km,₹ 6 00 000
+Baleno ZETA,Bangalore,2017,Diesel,68802km,₹ 6 50 000
+Ciaz ALPHA,Mahbubnagar,2017,Diesel,167730km,₹ 6 50 000
+Vitara Brezza  VDI,Ahmedabad,2017,Diesel,84560km,₹ 6 00 000
+Vitara Brezza  VDI,Mumbai,2017,Diesel,192288km,₹ 6 25 000
+Ertiga VDI,Kalyan,2017,Diesel,45212km,₹ 7 30 000
+Ciaz DELTA,Bengaluru,2017,Petrol,123790km,₹ 6 20 000
+Dzire VDI,Salem,2017,Diesel,134908km,₹ 6 75 000
+Baleno RS PETROL,Belgaum,2017,Petrol,92388km,₹ 6 10 000
+Vitara Brezza  LDI,Indore,2017,Diesel,38441km,₹ 7 25 000
+S-Cross ALPHA,Nellore,2017,Diesel,93622km,₹ 7 50 000
+Vitara Brezza  VDI,Malappuram,2017,Diesel,114075km,₹ 6 00 000
+Ciaz ZETA AUTOMATIC,Bengaluru,2017,Petrol,37002km,₹ 7 20 000
+Vitara Brezza VDI,Belgaum,2017,Diesel,113415km,₹ 6 90 000
+Vitara Brezza  VDI,Hyderabad,2017,Diesel,109966km,₹ 7 30 000
+Ciaz ZETA AUTOMATIC,Kollam,2017,Petrol,25748km,₹ 7 60 000
+S-Cross ALPHA,Lucknow,2017,Petrol,128712km,₹ 6 30 000
+Baleno ALPHA,Coimbatore,2017,Petrol,153228km,₹ 6 10 000
+Vitara Brezza  ZDI,Jaipur,2017,Diesel,58369km,₹ 6 10 000
+Vitara Brezza  ZDI+,Mangalore,2017,Diesel,89188km,₹ 7 50 000
+Ciaz ALPHA AUTOMATIC,Vadodara,2017,Petrol,50999km,₹ 7 35 000
+Dzire VDI,Solapur,2017,Diesel,214555km,₹ 6 40 000
+Vitara Brezza  ZDI,Hyderabad,2017,Diesel,117580km,₹ 6 70 000
+S-Cross DELTA,Madurai,2017,Diesel,47185km,₹ 6 70 000
+Vitara Brezza  VDI,Yavatmal,2017,Diesel,196626km,₹ 6 30 000
+Dzire VXI AMT,Mysore,2017,Petrol,66975km,₹ 6 25 000
+Dzire ZXI+ AMT,Kottayam,2017,Petrol,27365km,₹ 6 10 000
+Ertiga VDI,Sangli,2017,Diesel,104805km,₹ 7 60 000
+Ertiga ZXI+,Faridabad,2017,Petrol,46930km,₹ 6 00 000
+Dzire ZXI AMT,Bengaluru,2017,Petrol,31989km,₹ 6 80 000
+Ciaz SIGMA,Thrissur,2017,Diesel,66847km,₹ 6 40 000
+Vitara Brezza  VDI,Jabalpur,2017,Diesel,86808km,₹ 6 90 000
+Ciaz ZETA AUTOMATIC,Thane,2017,Petrol,78597km,₹ 7 50 000
+Vitara Brezza  VDI,Pune,2017,Diesel,76201km,₹ 8 50 000
+Vitara Brezza  VDI,Mysore,2017,Petrol,178123km,₹ 6 20 000
+Dzire VDI AMT,Kalyan,2017,Petrol,45212km,₹ 7 00 000
+Vitara Brezza  ZDI+,Vijayawada,2017,Diesel,135375km,₹ 6 45 000
+S-Cross SIGMA,Mysore,2017,Diesel,112503km,₹ 6 40 000
+Vitara Brezza  VDI,Cochin,2017,Petrol,65239km,₹ 7 00 000
+Ertiga ZDI+,Vishakhapattanam,2017,Diesel,145253km,₹ 7 20 000
+Dzire VDI,Bhopal,2017,Diesel,182863km,₹ 6 15 000
+Ciaz VDI (O),Bengaluru,2017,Diesel,158248km,₹ 6 35 000
+Swift Dzire VDI,Madurai,2017,Diesel,98258km,₹ 6 20 000
+Vitara Brezza  VDI,Satna,2017,Diesel,55547km,₹ 6 50 000
+Vitara Brezza  LDI,Indore,2017,Diesel,41325km,₹ 6 75 000
+Dzire VDI AMT,Nagpur,2017,Diesel,106557km,₹ 6 30 000
+Swift LXI,Kottayam,2017,Petrol,108912km,₹ 18 03 000
+Vitara Brezza  VDI,Bengaluru,2017,Diesel,146794km,₹ 6 75 000
+Vitara Brezza  ZDI+,Navi Mumbai Panvel,2017,Petrol,196840km,₹ 6 50 000
+Vitara Brezza  LDI,Bhubaneswar,2017,Diesel,118002km,₹ 8 95 000
+S-Cross ZETA,Hyderabad,2017,Diesel,125196km,₹ 7 70 000
+Ciaz ALPHA,Ahmedabad,2017,Petrol,65970km,₹ 6 00 000
+Vitara Brezza  VDI,Nagoan,2017,Diesel,102571km,₹ 7 50 000
+Vitara Brezza  VDI,Cochin,2017,Diesel,151614km,₹ 6 50 000
+S-Cross ZETA,Vijayawada,2017,Diesel,132062km,₹ 6 70 000
+Baleno DELTA,Vellore,2017,Diesel,42934km,₹ 6 00 000
+Vitara Brezza  ZDI+,Hyderabad,2017,Petrol,95317km,₹ 7 30 000
+S-Cross 1.6 ALPHA,Nagpur,2017,Diesel,132305km,₹ 6 80 000
+Vitara Brezza  VDI,Gaya,2017,Diesel,67195km,₹ 6 00 000
+Vitara Brezza VDI,Jabalpur,2017,Diesel,62153km,₹ 6 10 000
+Vitara Brezza  ZDI,Tuticorin,2017,Petrol,96355km,₹ 6 25 000
+Swift Dzire VDI,Nanded,2017,Diesel,225402km,₹ 6 50 000
+Vitara Brezza  VDI,Jalandhar,2017,Diesel,81233km,₹ 6 25 000
+Dzire ZXI+ AMT,Ahmedabad,2017,Petrol,14953km,₹ 6 75 000
+Dzire ZXI+ AMT,Madurai,2017,Petrol,24442km,₹ 7 70 000
+Vitara Brezza  VDI,Hubli,2017,Diesel,21409km,₹ 6 10 000
+Vitara Brezza  ZDI,Hyderabad,2017,Diesel,6688km,₹ 7 40 000
+Swift Dzire VDI,Nanded,2017,Diesel,225402km,₹ 6 50 000
+Vitara Brezza  VDI,Jalandhar,2017,Diesel,81233km,₹ 6 25 000
+Dzire VDI AMT,Belgaum,2017,Diesel,67589km,₹ 6 75 000
+Vitara Brezza  VDI,Calicut,2017,Diesel,96800km,₹ 6 50 000
+Vitara Brezza  ZDI+,Bhopal,2017,Diesel,74433km,₹ 6 85 000
+Vitara Brezza  ZDI,Jaipur,2016,Diesel,58369km,₹ 6 25 000
+Vitara Brezza  ZDI,Belgaum,2016,Diesel,109473km,₹ 6 90 000
+Swift Dzire ZDI AMT,Tuticorin,2016,Petrol,85211km,₹ 6 00 000
+Vitara Brezza  ZDI +,Shivamogga,2016,Petrol,65890km,₹ 6 55 000
+Swift Dzire ZDI AMT,Amravati,2016,Diesel,138214km,₹ 6 00 000
+Vitara Brezza  ZDI +,Shivamogga,2016,Petrol,65890km,₹ 6 55 000
+Vitara Brezza  LDI,Bengaluru,2016,Diesel,181740km,₹ 6 00 000
+Vitara Brezza  ZDI,Hyderabad,2016,Diesel,119559km,₹ 6 60 000
+S-Cross ALPHA 1.3,Indore,2016,Diesel,91492km,₹ 6 00 000
+Baleno ZETA,Trichy,2016,Petrol,82248km,₹ 6 35 000
+Vitara Brezza  ZDI,Ahmedabad,2016,Diesel,102536km,₹ 6 29 000
+S-Cross ZETA,Khargone,2016,Diesel,69551km,₹ 6 20 000
+Vitara Brezza  LDI,Trivandrum,2016,Petrol,29607km,₹ 6 85 000
+Ciaz ZDI,Bengaluru,2016,Diesel,103414km,₹ 6 50 000
+Ertiga VDI,Faridkot,2016,Diesel,164408km,₹ 6 00 000
+Ertiga ZXI+,Pune,2016,Petrol,88919km,₹ 7 75 000
+Vitara Brezza  LDI,Bangalore,2016,Diesel,93521km,₹ 6 20 000
+Ertiga ZXI+,Pune,2016,Petrol,88919km,₹ 7 75 000
+Vitara Brezza  LDI,Bangalore,2016,Diesel,93521km,₹ 6 20 000
+Ertiga VXI,Goa,2016,Petrol,69306km,₹ 6 30 000
+Ciaz AUTOMATIC ZXI,Goa,2016,Petrol,74144km,₹ 6 50 000
+S-Cross ZETA,Thanjavur,2016,Diesel,93747km,₹ 6 40 000
+Swift Dzire ZDI AMT,Hubli,2016,Diesel,85893km,₹ 6 35 000
+S-Cross ZETA,Indore,2016,Diesel,57301km,₹ 6 05 000
+Ertiga VDI,Mehsana,2016,Diesel,130736km,₹ 6 00 000
+Vitara Brezza  ZDI,Tirunelveli,2016,Diesel,176662km,₹ 6 35 000
+Vitara Brezza  ZDI,Gaya,2016,Diesel,62040km,₹ 6 50 000
+Vitara Brezza  VDI,Calicut,2016,Petrol,96800km,₹ 6 15 000
+Ertiga ZDI+,Kolhapur,2016,Diesel,94604km,₹ 7 10 000
+Ertiga GREEN VXI,Mumbai,2016,CNG,125714km,₹ 6 70 000
+Swift Dzire ZDI AMT,Hyderabad,2016,Diesel,125313km,₹ 6 20 000
+Vitara Brezza  VDI,Hyderabad,2016,Diesel,122719km,₹ 6 20 000
+Vitara Brezza  ZDI,Sangli,2016,Diesel,139800km,₹ 7 50 000
+Vitara Brezza  VDI,Vishakhapattanam,2016,Diesel,141734km,₹ 6 00 000
+Vitara Brezza  ZDI +,Yavatmal,2016,Diesel,256575km,₹ 6 00 000
+Ertiga ZDI+,Baramati,2016,Diesel,184271km,₹ 6 50 000
+Ciaz ZXI,Bengaluru,2016,Petrol,90269km,₹ 6 50 000
+S-Cross DELTA,Kota,2016,Diesel,110043km,₹ 6 45 000
+Ertiga VDI,Bhopal,2016,Diesel,127271km,₹ 6 99 000
+S-Cross ZETA,Tirunelveli,2016,Diesel,184981km,₹ 6 35 000
+Vitara Brezza  ZDI,Calicut,2016,Petrol,20567km,₹ 7 45 000
+Ertiga VDI,Hyderabad,2016,Diesel,94966km,₹ 7 40 000
+Baleno ALPHA,Belgaum,2016,Diesel,95140km,₹ 6 25 000
+Ertiga VXI AT,Mumbai,2016,Petrol,34168km,₹ 6 25 000
+Vitara Brezza  ZDI,Mahbubnagar,2016,Diesel,130999km,₹ 6 90 000
+Vitara Brezza  VDI,Shaibzada Ajit Singh Nagar,2016,Diesel,114256km,₹ 6 25 000
+Vitara Brezza  VDI,Mohali,2016,Diesel,92231km,₹ 6 25 000
+S-Cross 1.6 ALPHA,Udhampur,2016,Diesel,22290km,₹ 7 45 000
+S-Cross ALPHA,Jalgaon,2016,Diesel,130703km,₹ 6 30 000
+Vitara Brezza  VDI,Navi Mumbai,2016,Petrol,55630km,₹ 6 25 000
+Ciaz ZDI+,Mysore,2016,Diesel,154937km,₹ 6 00 000
+Ertiga VDI,Lucknow,2015,Petrol,0km,₹ 6 10 000
+Ciaz VDI+,Salem,2015,Diesel,114638km,₹ 6 30 000
+Ertiga VXI,Mumbai,2015,Petrol,63644km,₹ 6 80 000
+Ertiga ZDI,Jaipur,2015,Diesel,90502km,₹ 6 00 000
+Ciaz CIAZ RS,Amravati,2015,Diesel,135342km,₹ 6 20 000
+Ertiga VDI,Hyderabad,2015,Diesel,52877km,₹ 6 45 000
+Ertiga ZDI,Hyderabad,2015,Diesel,93203km,₹ 7 50 000
+Ertiga VDI,Belgaum,2012,Diesel,146305km,₹ 6 25 000
+Ertiga ZDI,Tuticorin,2012,Petrol,96358km,₹ 6 85 000
+Zen Estilo LXI,Muvattupuzha,2011,Petrol,80632km,₹ 8 51 000
+Omni LPG STD,Jaunpur,2011,Petrol,85600km,₹ 10 00 000
+Baleno DELTA,Baramati,2021,Petrol,57659km,₹ 6 50 000
+Ertiga VXI 6AT,Kayamkulam,2024,Petrol,29430km,₹ 10 75 000
+Ertiga ZXI CNG,Faridabad,2024,CNG,22920km,₹ 11 00 000
+Swift VXI,Bangalore,2023,Petrol,14308km,₹ 7 10 000
+Dzire ZXI,Salem,2023,Diesel,30245km,₹ 8 90 000
+Baleno ZETA AGS,Kolhapur,2023,Petrol,66887km,₹ 7 75 000
+Baleno ZETA,Bhilai,2023,Petrol,42364km,₹ 7 70 000
+Ignis ALPHA,Cochin,2023,Petrol,28990km,₹ 7 60 000
+Wagon R ZXI+ AGS,Chennai,2023,Petrol,24846km,₹ 6 75 000
+New Brezza ZXI+,Bangalore,2023,Petrol,43678km,₹ 11 70 000
+Baleno ZETA CNG,Pune,2023,CNG,43321km,₹ 8 25 000
+Ertiga TOUR M CNG,Ahmedabad,2022,CNG,135596km,₹ 9 00 000
+Baleno ALPHA AGS,Bengaluru,2022,Petrol,33266km,₹ 9 20 000
+Wagon R VXI,Indore,2022,CNG,47741km,₹ 6 25 000
+S-Cross ZETA,Bengaluru,2022,Petrol,19601km,₹ 9 85 000
+New Brezza VXI,Bangalore,2022,Petrol,52333km,₹ 9 50 000
+S-Cross ZETA,Bengaluru,2022,Petrol,19601km,₹ 9 85 000
+Baleno DELTA,Pune,2022,Petrol,41152km,₹ 6 75 000
+Dzire VXI CNG,Morbi,2022,CNG,76372km,₹ 6 95 000
+Dzire ZXI+,Bengaluru,2022,Petrol,93160km,₹ 7 40 000
+Ciaz ZETA,Muzaffarpur,2022,Petrol,66403km,₹ 7 11 000
+Ertiga VXI,Jaipur,2022,Petrol,110509km,₹ 9 25 000
+Dzire ZXI+ AGS,Bangalore,2022,Petrol,25811km,₹ 8 00 000
+Ignis ZETA,Salem,2022,Petrol,17825km,₹ 7 00 000
+Dzire VXI AGS,Hubli,2022,Petrol,67682km,₹ 7 25 000
+Baleno DELTA,Pune,2021,Petrol,70478km,₹ 6 50 000
+Baleno ZETA,Bengaluru,2021,Petrol,22688km,₹ 7 05 000
+Swift VXI,Calicut,2021,Petrol,47119km,₹ 6 85 000
+Vitara Brezza  VXI,Pune,2021,Petrol,83405km,₹ 8 05 000
+Vitara Brezza  VXI,Hyderabad,2021,Petrol,67198km,₹ 8 75 000
+Swift ZXI+ AMT,Kayamkulam,2021,Petrol,88247km,₹ 6 60 000
+Vitara Brezza  VXI,Siliguri,2021,Petrol,25791km,₹ 7 60 000
+Dzire VXI,Mysore,2021,Petrol,60683km,₹ 7 10 000
+Swift VXI AMT,Malappuram,2020,Petrol,54115km,₹ 6 00 000
+Swift VXI AMT,Bengaluru,2020,Petrol,52699km,₹ 6 25 000
+Dzire VXI,Tezpur,2020,Petrol,47239km,₹ 6 86 000
+Baleno DELTA,Mysore,2020,Petrol,26828km,₹ 6 60 000
+Vitara Brezza  VXI,Bhopal,2020,Petrol,9km,₹ 7 99 000
+Baleno ZETA,Jaipur,2020,Petrol,81145km,₹ 6 10 000
